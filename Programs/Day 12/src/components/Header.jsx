@@ -1,0 +1,2 @@
+import { NavLink } from 'react-router-dom';
+export default function Header() { const cls = ({isActive}) => isActive ? 'nav-link active' : 'nav-link'; return <header className="site-header"><div className="header-inner"><NavLink to="/" className="brand">Student<span>Portal</span></NavLink><nav><NavLink end to="/" className={cls}>Home</NavLink><NavLink to="/about" className={cls}>About</NavLink><NavLink to="/students" className={cls}>Students</NavLink><NavLink to="/contact" className={cls}>Contact</NavLink></nav></div></header>; }

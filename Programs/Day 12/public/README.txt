@@ -1,0 +1,1 @@
+Place static assets here, such as images or icons. Vite serves files in this folder from the site root.\n

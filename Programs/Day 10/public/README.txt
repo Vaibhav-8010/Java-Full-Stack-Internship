@@ -1,0 +1,1 @@
+Files placed in public are served from the website root. For example, public/logo.png can be referenced as /logo.png. This project does not need extra public assets.

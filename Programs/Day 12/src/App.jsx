@@ -1,0 +1,4 @@
+import { Routes, Route } from 'react-router-dom';
+import Header from './components/Header'; import Footer from './components/Footer';
+import Home from './pages/Home'; import About from './pages/About'; import Students from './pages/Students'; import StudentDetails from './pages/StudentDetails'; import Contact from './pages/Contact'; import NotFound from './pages/NotFound';
+export default function App() { return <div className="app"><Header/><main className="page-container"><Routes><Route path="/" element={<Home/>}/><Route path="/about" element={<About/>}/><Route path="/students" element={<Students/>}/><Route path="/students/:studentId" element={<StudentDetails/>}/><Route path="/contact" element={<Contact/>}/><Route path="*" element={<NotFound/>}/></Routes></main><Footer/></div>; }

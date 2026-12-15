@@ -1,0 +1,1 @@
+export default function Footer() { return <footer className="site-footer">© 2026 Student Learning Portal · Day 12 React Routing Practice</footer>; }
